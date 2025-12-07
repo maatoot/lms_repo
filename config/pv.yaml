@@ -11,6 +11,6 @@ spec:
   persistentVolumeReclaimPolicy: Retain
   storageClassName: ""
   awsElasticBlockStore:
-    volumeID: vol-02ae58458fced3270
+    volumeID: vol-0d93d30a02a67dde2
     fsType: ext4
 
